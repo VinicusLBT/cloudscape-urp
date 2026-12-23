@@ -1,0 +1,11 @@
+{
+  "name": "com.vinicuslbt.cloudscape-urp",
+  "version": "0.1.0-preview.1",
+  "displayName": "Cloudscape URP",
+  "description": "Procedural sky and ray-marched volumetric clouds for Unity URP, extracted from an independent game.",
+  "unity": "6000.3",
+  "license": "MIT",
+  "dependencies": { "com.unity.render-pipelines.universal": "17.3.0" },
+  "keywords": ["clouds", "volumetric", "sky", "urp", "weather"],
+  "author": { "name": "Vinicius Bittencourt" }
+}

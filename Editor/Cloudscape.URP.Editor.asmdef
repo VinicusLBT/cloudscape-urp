@@ -1,0 +1,6 @@
+{
+  "name": "Cloudscape.URP.Editor",
+  "references": ["Cloudscape.URP", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
